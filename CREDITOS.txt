@@ -1,0 +1,51 @@
+﻿CRÉDITOS DE AULA USB
+
+DIBUJOS
+   Fluent Emoji, de Microsoft (licencia MIT). El xilófono se dibujó para este programa.
+
+VOZ
+   Kokoro, voz en español ef_dora (licencia Apache 2.0). Es una voz hecha por computadora.
+
+SONIDOS (todos CC0, de uso libre)
+   Grabaciones de freesound.org, recortadas a partir de la colección ESC-50:
+   - flys-I.wav, de galeku: http://www.freesound.org/people/galeku/sounds/46938/
+   - ps_fast_flighby_01.wav, de laribum: http://www.freesound.org/people/laribum/sounds/215447/
+   - babys crying.mp3, de winsx87: http://www.freesound.org/people/winsx87/sounds/152007/
+   - A pig grunting, grumbling and falling asleep (France, Limousin), de felix.blume: http://www.freesound.org/people/felix.blume/sounds/158746/
+   - sorana bells_sette_casa.wav, de dADDoiT: http://www.freesound.org/people/dADDoiT/sounds/56926/
+   - Fire Crackling 02.mp3, de kingsrow: http://www.freesound.org/people/kingsrow/sounds/182368/
+   - 02 Cat Miauing, de aminut: http://www.freesound.org/people/aminut/sounds/177614/
+   - cockeril.wav, de Charliefarley: http://www.freesound.org/people/Charliefarley/sounds/34119/
+   - chicken_chatter.aif, de jsbarrett: http://www.freesound.org/people/jsbarrett/sounds/200330/
+   - Small Helicopter Takes Off, de senorstudy: http://www.freesound.org/people/senorstudy/sounds/172649/
+   - barrage_of_crickets_chirping.wav, de ianjuby: http://www.freesound.org/people/ianjuby/sounds/134802/
+   - unlocki door to mod rain.wav, de cognito perceptu: http://www.freesound.org/people/cognito%20perceptu/sounds/17367/
+   - momoscas 1.flac, de galeku: http://www.freesound.org/people/galeku/sounds/104761/
+   - engine2_up.wav, de ReadeOnly: http://www.freesound.org/people/ReadeOnly/sounds/186962/
+   - 20120202 Bangkok Thunderstorm, de kijjaz: http://www.freesound.org/people/kijjaz/sounds/144891/
+   -  A herd of sheep are bleating, some dogs are barking and the horses are neighing... in a field in patagonia (Tierra del Fuego, Argentina), de felix.blume: http://www.freesound.org/people/felix.blume/sounds/197408/
+   - one bark of a poodle dog, de fabiopx: http://www.freesound.org/people/fabiopx/sounds/170015/
+   - Dog Barking, de Jace: http://www.freesound.org/people/Jace/sounds/155312/
+   - binaural-birds-06-05-2013.flac, de dwareing: http://www.freesound.org/people/dwareing/sounds/187769/
+   - file0306_pond_frog_bird_3.wav, de maphill: http://www.freesound.org/people/maphill/sounds/187201/
+   - outro-dia-mais.wav, de galeku: http://www.freesound.org/people/galeku/sounds/74517/
+   - Distressed Mother Cow and Calves.wav, de lolamadeus: http://www.freesound.org/people/lolamadeus/sounds/194899/
+   - Footsteps in Factory Hall on Wood and Concrete.wav, de RutgerMuller: http://www.freesound.org/people/RutgerMuller/sounds/155858/
+   - Clapping, Medium Audience, slow to fast.wav, de issalcake: http://www.freesound.org/people/issalcake/sounds/115920/
+   De la colección game-sound-effects de Chris Wu (sonidos CC0 1.0): búho, caballo, lobo, mono, pato, tren, risa,
+   gato y comida.
+   Los demás sonidos se recrearon por computadora para este programa.
+
+LICENCIA DE LOS DIBUJOS (Fluent Emoji)
+   MIT License. Copyright (c) Microsoft Corporation.
+   Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+   documentation files (the "Software"), to deal in the Software without restriction, including without limitation
+   the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software,
+   and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+   The above copyright notice and this permission notice shall be included in all copies or substantial portions
+   of the Software.
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+   TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+   CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
